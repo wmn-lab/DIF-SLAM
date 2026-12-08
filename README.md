@@ -48,6 +48,9 @@ That prototype was not used in the reported experiments.
 
 ## Availability
 
+The complete source code and datasets will be uploaded to this repository
+after the paper is accepted for publication.
+
 The complete experiment configurations, evaluation tools, and UVDA-Sim dataset
 will be released upon acceptance of the paper.
 
